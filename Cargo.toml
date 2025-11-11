@@ -1,0 +1,22 @@
+[package]
+name = "tvt"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+chrono = "0.4.42"
+clap = "4.5.16"
+cli-table = "0.4.9"
+dialoguer = "0.11.0"
+include_dir = "0.7.4"
+log = "0.4.22"
+rusqlite = { version = "0.37.0", features = ["bundled", "chrono"] }
+rusqlite_migration = { version = "2.3.0", features = ["from-directory"] }
+serde = { version = "1.0.208", features = ["derive"] }
+serde_json = "1.0.125"
+strum = { version = "0.26.3", features = ["derive"] }
+strum_macros = "0.26.4"
+thiserror = "1.0.63"
+uuid = { version = "1.10.0", features = ["v4", "fast-rng", "v7"] }
